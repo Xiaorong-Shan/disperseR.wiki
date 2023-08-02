@@ -20,6 +20,7 @@ srun -p normal --mem 30g -t 0-04:00 -c 1 -N 1 --pty /bin/bash
 Load necessary modules
 
 ```
+module load hosts/hopper
 module load gnu10/10.3.0
 module load openmpi
 module load netcdf-c netcdf-fortran parallel-netcdf
