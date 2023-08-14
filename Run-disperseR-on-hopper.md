@@ -14,7 +14,7 @@ cd HAQ_LAB/xshan2/disperseR_sherry/
 Start a task on hopper
 
 ```
-srun -p normal --mem 30g -t 0-04:00 -c 1 -N 1 --pty /bin/bash
+salloc -p normal --mem 30g -c 1 -N 1 
 ```
 
 Load necessary modules
