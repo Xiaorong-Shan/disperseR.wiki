@@ -24,6 +24,7 @@ module load hosts/hopper
 module load gnu10/10.3.0
 module load openmpi
 module load netcdf-c netcdf-fortran parallel-netcdf
+module load geos gdal proj sqlite udunits 
 module load r/4.3.1
 ```
 
