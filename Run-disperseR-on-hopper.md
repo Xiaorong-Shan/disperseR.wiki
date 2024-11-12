@@ -24,7 +24,7 @@ module load hosts/hopper
 module load gnu10/10.3.0
 module load openmpi
 module load netcdf-c netcdf-fortran parallel-netcdf
-module load r/4.1.2-dx
+module load r/4.3.1
 ```
 
 Enter R to go into R studio, and then set up disperseR running directory
